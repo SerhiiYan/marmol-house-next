@@ -5,6 +5,7 @@
   "category": "a-frame",
   "purpose": "business",
   "style": "Классический A-frame",
+  "fixPrice": 101100,
   "priceCategory": "economy",
   "terraceArea": 14,
   "availableTech": [
