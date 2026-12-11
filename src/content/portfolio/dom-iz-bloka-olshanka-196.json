@@ -1,11 +1,13 @@
 {
   "title": "Каменный дом 196 м²",
   "isHero": true,
-  "mainImage": "/portfolio/malaya-olshanka196/1.webp",
+  "mainImage": "/portfolio/malaya-olshanka196/5.webp",
   "gallery": [
+    "/portfolio/malaya-olshanka196/1.webp",
     "/portfolio/malaya-olshanka196/2.webp",
     "/portfolio/malaya-olshanka196/3.webp",
-    "/portfolio/malaya-olshanka196/4.webp"
+    "/portfolio/malaya-olshanka196/4.webp",
+    "/portfolio/malaya-olshanka196/5.webp"
   ],
   "technology": "block",
   "specs": {
